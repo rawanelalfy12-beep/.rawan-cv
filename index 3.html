@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Resume of Rawan Osama, fourth-year Artificial Intelligence – Cybersecurity student at Egyptian Russian University (ERU), seeking cybersecurity internship opportunities.">
+<meta name="author" content="Rawan Osama">
+<meta name="color-scheme" content="dark">
+<title>Rawan Osama | Cybersecurity Student | Resume</title>
+<style>
+:root{
+  --bg:#080b0a; --panel:#111716; --panel-2:#0d1211; --line:#1f2c28;
+  --green:#39ff88; --emerald:#10b981; --deep:#0b3d2c;
+  --text:#eef3f1; --muted:#a3b3ad;
+  --sans:"Segoe UI","Helvetica Neue",Arial,system-ui,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);font-size:16px;line-height:1.6}
+a{color:var(--green);text-decoration:none;border-bottom:1px solid rgba(57,255,136,.35);overflow-wrap:anywhere}
+a:hover{border-bottom-color:var(--green)}
+a:focus-visible{outline:2px solid var(--green);outline-offset:3px;border-radius:2px}
+ul{list-style:none;margin:0;padding:0}
+h1,h2,h3,p{margin:0}
+.skip{position:absolute;left:-999px;top:8px;background:var(--green);color:#04130b;padding:8px 14px;border-radius:6px;font-weight:600;border:0;z-index:10}
+.skip:focus{left:8px}
+
+.page{max-width:1120px;margin:0 auto;padding:28px 20px 40px}
+
+/* Header */
+.hero{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:14px;padding:44px 40px 36px;
+  background:
+    linear-gradient(90deg,rgba(57,255,136,.045) 1px,transparent 1px) 0 0/34px 34px,
+    linear-gradient(0deg,rgba(57,255,136,.045) 1px,transparent 1px) 0 0/34px 34px,
+    radial-gradient(120% 140% at 100% 0%,rgba(16,185,129,.22),transparent 55%),
+    var(--panel-2)}
+.hero::after{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:linear-gradient(var(--green),var(--emerald) 60%,transparent)}
+.hero-inner{display:flex;gap:28px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.hero h1{font-size:clamp(2.4rem,6vw,3.9rem);line-height:1.02;font-weight:700;letter-spacing:-.025em}
+.role{margin-top:14px;font-size:1.3rem;font-weight:600;color:var(--green)}
+.affil{margin-top:6px;color:var(--muted);font-size:1.02rem}
+.mark{flex:none;width:92px;height:92px;color:var(--green);filter:drop-shadow(0 0 14px rgba(57,255,136,.35))}
+.quick{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.quick a{display:inline-block;padding:7px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(8,11,10,.6);color:var(--text);font-size:.95rem}
+.quick a:hover{border-color:var(--green);color:var(--green)}
+
+/* Layout */
+.layout{display:grid;grid-template-columns:320px 1fr;gap:22px;margin-top:22px;align-items:start}
+.col{display:grid;gap:22px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:24px 26px}
+.card h2{font-size:1.15rem;font-weight:700;letter-spacing:.01em;display:flex;align-items:center;gap:10px;margin-bottom:16px}
+.card h2::before{content:"";width:10px;height:10px;border-radius:2px;background:var(--green);box-shadow:0 0 10px rgba(57,255,136,.55);flex:none}
+.card h3{font-size:1.05rem;font-weight:600}
+.muted{color:var(--muted)}
+
+/* Contact */
+.contact li{padding:10px 0;border-top:1px solid var(--line)}
+.contact li:first-child{border-top:0;padding-top:0}
+.contact li:last-child{padding-bottom:0}
+.contact .k{display:block;color:var(--muted);font-size:.85rem}
+
+/* Skills */
+.group+.group{margin-top:18px}
+.group h3{font-size:.95rem;color:var(--muted);font-weight:600;margin-bottom:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips li{padding:5px 11px;border:1px solid var(--deep);border-radius:5px;background:rgba(16,185,129,.09);font-size:.93rem}
+.note{margin-top:16px;font-size:.88rem;color:var(--muted)}
+
+/* Education + knowledge */
+.edu{display:grid;grid-template-columns:1fr auto;gap:6px 24px;align-items:start}
+.edu .uni{color:var(--green);font-weight:600}
+.facts{display:grid;gap:10px}
+.facts div{border:1px solid var(--line);border-radius:6px;padding:8px 14px;background:var(--panel-2)}
+.facts dt{font-size:.8rem;color:var(--muted)}
+.facts dd{margin:0;font-weight:600}
+.facts{margin:0}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.k-item{border:1px solid var(--line);border-left:3px solid var(--emerald);border-radius:6px;padding:14px 16px;background:var(--panel-2)}
+.k-item h3{margin-bottom:4px}
+.k-item p{color:var(--muted);font-size:.94rem}
+
+/* Placeholders */
+.ph{border:1px dashed #2f4a40;border-radius:8px;padding:16px 18px;background:var(--panel-2)}
+.ph h3{color:var(--muted)}
+.ph p{margin-top:4px;color:var(--muted);font-size:.94rem}
+
+/* Languages */
+.lang li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid var(--line)}
+.lang li:first-child{border-top:0;padding-top:0}
+.lang li:last-child{padding-bottom:0}
+.lang strong{font-weight:600}
+.lang span{color:var(--green)}
+
+footer{margin-top:26px;text-align:center;color:var(--muted);font-size:.88rem}
+
+@media (max-width:860px){
+  .layout{grid-template-columns:1fr}
+  .hero{padding:32px 22px 28px}
+  .mark{width:64px;height:64px}
+  .grid2{grid-template-columns:1fr}
+  .edu{grid-template-columns:1fr}
+}
+
+@page{size:A4;margin:0}
+@media print{
+  html,body{background:var(--bg)!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  body{font-size:10pt;line-height:1.45}
+  .page{max-width:none;padding:10mm 11mm}
+  .skip,.quick{display:none}
+  .hero{padding:20px 24px;break-inside:avoid}
+  .hero h1{font-size:30pt}
+  .role{font-size:12pt;margin-top:8px}
+  .mark{width:54px;height:54px;filter:none}
+  .layout{grid-template-columns:70mm 1fr;gap:12px;margin-top:12px}
+  .col{gap:12px}
+  .card{padding:14px 16px;break-inside:avoid}
+  .card h2{font-size:11pt;margin-bottom:10px}
+  .k-item,.ph{break-inside:avoid}
+  a{border-bottom:0}
+  footer{margin-top:12px}
+}
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main-content">Skip to main content</a>
+
+<div class="page">
+
+  <header class="hero">
+    <div class="hero-inner">
+      <div>
+        <h1>Rawan Osama</h1>
+        <p class="role">Cybersecurity Student</p>
+        <p class="affil">Artificial Intelligence – Cybersecurity, Egyptian Russian University (ERU)</p>
+      </div>
+      <svg class="mark" viewBox="0 0 64 64" role="img" aria-label="Shield with a check mark, representing information security" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M32 5 10 13v17c0 14 9.5 24.500 22 29 12.500-4.500 22-15 22-29V13z"/>
+        <path d="M32 14 18 19.500V30c0 9.500 6 16.500 14 20 8-3.500 14-10.500 14-20V19.500z" stroke-opacity=".45"/>
+        <path d="m23.500 31.500 6 6 11.500-12.500"/>
+      </svg>
+    </div>
+    <nav class="quick" aria-label="Contact and profile links">
+      <a href="mailto:235355@eru.edu.eg">Email</a>
+      <a href="https://www.linkedin.com/in/rawan-elalfy-82265a300/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://github.com/rawanelalfy12-beep" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </nav>
+  </header>
+
+  <main id="main-content" class="layout">
+
+    <!-- Sidebar -->
+    <div class="col">
+
+      <section class="card" aria-labelledby="contact-h">
+        <h2 id="contact-h">Contact and links</h2>
+        <address style="font-style:normal">
+          <ul class="contact">
+            <li><span class="k">Email</span><a href="mailto:235355@eru.edu.eg">235355@eru.edu.eg</a></li>
+            <li><span class="k">LinkedIn</span><a href="https://www.linkedin.com/in/rawan-elalfy-82265a300/" target="_blank" rel="noopener noreferrer">linkedin.com/in/rawan-elalfy-82265a300</a></li>
+            <li><span class="k">GitHub</span><a href="https://github.com/rawanelalfy12-beep" target="_blank" rel="noopener noreferrer">github.com/rawanelalfy12-beep</a></li>
+            <li><span class="k">University</span>Egyptian Russian University (ERU)</li>
+          </ul>
+        </address>
+      </section>
+
+      <section class="card" aria-labelledby="tech-h">
+        <h2 id="tech-h">Technical skills</h2>
+        <div class="group">
+          <h3>Networking</h3>
+          <ul class="chips">
+            <li>Computer Networking</li>
+            <li>Network Security Fundamentals</li>
+          </ul>
+        </div>
+        <div class="group">
+          <h3>Security foundations</h3>
+          <ul class="chips">
+            <li>Cybersecurity Fundamentals</li>
+            <li>Information Security</li>
+            <li>Access Control</li>
+            <li>Security Awareness</li>
+          </ul>
+        </div>
+        <div class="group">
+          <h3>Forensics</h3>
+          <ul class="chips">
+            <li>Digital Forensics Fundamentals</li>
+          </ul>
+        </div>
+        <div class="group">
+          <h3>Systems and web</h3>
+          <ul class="chips">
+            <li>Linux Fundamentals</li>
+            <li>Basic HTML</li>
+          </ul>
+        </div>
+        <p class="note">Foundational level, developed through university study.</p>
+      </section>
+
+      <section class="card" aria-labelledby="soft-h">
+        <h2 id="soft-h">Soft skills</h2>
+        <ul class="chips">
+          <li>Critical Thinking</li>
+          <li>Problem Solving</li>
+          <li>Communication</li>
+          <li>Teamwork</li>
+          <li>Time Management</li>
+          <li>Attention to Detail</li>
+        </ul>
+      </section>
+
+      <section class="card" aria-labelledby="lang-h">
+        <h2 id="lang-h">Languages</h2>
+        <ul class="lang">
+          <li><strong>Arabic</strong><span>Native</span></li>
+          <li><strong>English</strong><span>Intermediate</span></li>
+        </ul>
+      </section>
+
+    </div>
+
+    <!-- Main column -->
+    <div class="col">
+
+      <section class="card" aria-labelledby="profile-h">
+        <h2 id="profile-h">Professional summary</h2>
+        <p>Fourth-year Artificial Intelligence – Cybersecurity student at the Egyptian Russian University, graduating in 2027. I am building a solid foundation in networking, information security, access control, and digital forensics, supported by working knowledge of Linux. I approach security problems with critical thinking and close attention to detail, and I am looking for an internship where I can apply my academic knowledge, learn from experienced practitioners, and grow into a capable security professional.</p>
+      </section>
+
+      <section class="card" aria-labelledby="edu-h">
+        <h2 id="edu-h">Education</h2>
+        <article class="edu" aria-labelledby="edu-degree">
+          <div>
+            <h3 id="edu-degree">Artificial Intelligence – Cybersecurity</h3>
+            <p class="uni">Egyptian Russian University (ERU)</p>
+          </div>
+          <dl class="facts">
+            <div><dt>Academic year</dt><dd>Fourth Year</dd></div>
+            <div><dt>Expected graduation</dt><dd><time datetime="2027">2027</time></dd></div>
+          </dl>
+        </article>
+      </section>
+
+      <section class="card" aria-labelledby="know-h">
+        <h2 id="know-h">Networking and information security knowledge</h2>
+        <div class="grid2">
+          <article class="k-item">
+            <h3>Networking</h3>
+            <p>Fundamentals of computer networks and how systems communicate.</p>
+          </article>
+          <article class="k-item">
+            <h3>Network security</h3>
+            <p>Core principles for protecting network communication.</p>
+          </article>
+          <article class="k-item">
+            <h3>Information security</h3>
+            <p>Protecting the confidentiality, integrity, and availability of information.</p>
+          </article>
+          <article class="k-item">
+            <h3>Access control</h3>
+            <p>Managing and restricting who can use systems and resources.</p>
+          </article>
+          <article class="k-item">
+            <h3>Digital forensics</h3>
+            <p>Fundamentals of collecting and analyzing digital evidence.</p>
+          </article>
+          <article class="k-item">
+            <h3>Security awareness</h3>
+            <p>Recognizing common risks and practicing safe behavior.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="card" aria-labelledby="proj-h">
+        <h2 id="proj-h">Academic projects</h2>
+        <article class="ph" aria-labelledby="proj-1">
+          <h3 id="proj-1">[Project name]</h3>
+          <p>[Describe the project goal, your role, and the tools or concepts used.]</p>
+        </article>
+      </section>
+
+      <section class="card" aria-labelledby="cert-h">
+        <h2 id="cert-h">Certifications and courses</h2>
+        <article class="ph" aria-labelledby="cert-1">
+          <h3 id="cert-1">[Certification or course name]</h3>
+          <p>[Issuing organization, year]</p>
+        </article>
+      </section>
+
+    </div>
+  </main>
+
+  <footer>
+    <p>Rawan Osama, Cybersecurity Student, Egyptian Russian University (ERU)</p>
+  </footer>
+
+</div>
+</body>
+</html>
